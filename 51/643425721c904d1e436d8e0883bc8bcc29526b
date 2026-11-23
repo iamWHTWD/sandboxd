@@ -1,0 +1,21 @@
+test/e2e/e2e_run_test.go
+  s_8d737ed233a6d7::t_da0af38db196b1 134-179
+test/e2e/e2e-run.sh
+  s_8d737ed233a6d7::t_da0af38db196b1 795-805,2142,2276,2661,2756
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "51643425721c904d1e436d8e0883bc8bcc29526b",
+  "prompts": {},
+  "sessions": {
+    "s_8d737ed233a6d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e32f-a4e0-73f0-a1e2-0b57b29e895b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

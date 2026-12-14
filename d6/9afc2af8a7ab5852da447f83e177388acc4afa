@@ -1,0 +1,98 @@
+internal/server/fsmanager_conversion_test.go
+  s_ce8ce1c0f49dfa::t_1442bd5d1e6da5 7-10,12,15-16,20-23,26-28,31-35,39-64,68-95
+  s_ce8ce1c0f49dfa::t_2752af83c08317 14,96-98
+  s_ce8ce1c0f49dfa::t_db08d720f0de59 1-6,11,13,17-19,24-25,29-30,36-38,65-67,107
+  s_ce8ce1c0f49dfa::t_e78f3a1e4086e8 99-106
+pkg/imagemanager/module_test.go
+  s_ce8ce1c0f49dfa::t_4b67060c34c02f 1-54
+pkg/imagemanager/api/http_handler_test.go
+  s_ce8ce1c0f49dfa::t_07451707843a6c 480,569,726-727
+  s_ce8ce1c0f49dfa::t_1442bd5d1e6da5 570-572
+  s_ce8ce1c0f49dfa::t_e1a8813e34cc9d 728
+configs/sandboxd.toml
+  s_ce8ce1c0f49dfa::t_6a9bc62fd3ea72 161-168
+pkg/imagemanager/conversion/queue.go
+  s_ce8ce1c0f49dfa::t_554b98160b411b 30-32
+  s_ce8ce1c0f49dfa::t_7de0fc73164c05 178-180,209-210
+  s_ce8ce1c0f49dfa::t_68f0e217e6a138 190-191
+  s_ce8ce1c0f49dfa::t_2026274b2ca74f 1-29,33-177,181-189,192-208,211-218
+pkg/imagemanager/api/rootfs_test.go
+  s_ce8ce1c0f49dfa::t_68f0e217e6a138 28-41,45-48,54-63,83-84,124-128
+  s_ce8ce1c0f49dfa::t_1442bd5d1e6da5 7-18,20-24,42-44,49-53,64-72,74-82,86-123,129-138
+  s_ce8ce1c0f49dfa::t_b1b68e26b241ab 1-6,19,25-27,85,139
+  s_ce8ce1c0f49dfa::t_6d4e1fc33dd36c 73
+pkg/imagemanager/api/http.go
+  s_ce8ce1c0f49dfa::t_c9cb79de59137c 63,86,93,528,532-534
+  s_ce8ce1c0f49dfa::t_943dd2582aef44 35,531,540,546
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_2752af83c08317 27-43
+config/config.go
+  s_ce8ce1c0f49dfa::t_6a9bc62fd3ea72 23-24,113-114
+config/config_test.go
+  s_ce8ce1c0f49dfa::t_58a7b8d3bfd965 60-82
+internal/server/server.go
+  s_ce8ce1c0f49dfa::t_6a9bc62fd3ea72 975
+pkg/imagemanager/nydus/registry.go
+  s_ce8ce1c0f49dfa::t_554b98160b411b 101,105,109-110,112-114,116
+  s_ce8ce1c0f49dfa::t_943dd2582aef44 97-98,102-103,107-108,115,118,120,124-126,154,157,160
+  s_ce8ce1c0f49dfa::t_68f0e217e6a138 111,130-140,142-143
+  s_ce8ce1c0f49dfa::t_c9cb79de59137c 99-100,106,127-129
+pkg/imagemanager/conversion/queue_test.go
+  s_ce8ce1c0f49dfa::t_68f0e217e6a138 96
+  s_ce8ce1c0f49dfa::t_0d90fb9bcc295d 1-95,97-139,141-171
+  s_ce8ce1c0f49dfa::t_10e5adb84d127e 140
+pkg/imagemanager/api/rootfs.go
+  s_ce8ce1c0f49dfa::t_68f0e217e6a138 16,67,75-80,89-94,104
+  s_ce8ce1c0f49dfa::t_56f454696001de 1-6,17-21,24-26,28-30,35-37,43-46,100-102,115
+  s_ce8ce1c0f49dfa::t_c9cb79de59137c 7-14,22-23,27,31-34,38-42,47-59,61-65,68-74,82-88,95-99,103,105-114
+  s_ce8ce1c0f49dfa::t_554b98160b411b 15,60,66,81
+internal/server/fsmanager.go
+  s_ce8ce1c0f49dfa::t_c9cb79de59137c 36,38-39,78,112-140,159-163
+  s_ce8ce1c0f49dfa::t_1150e095f96467 37,76,110,141-142,144
+  s_ce8ce1c0f49dfa::t_2752af83c08317 111
+pkg/imagemanager/module.go
+  s_ce8ce1c0f49dfa::t_24e7d5c6b2d8d3 119
+  s_ce8ce1c0f49dfa::t_2752af83c08317 166
+  s_ce8ce1c0f49dfa::t_e78f3a1e4086e8 167-168
+  s_ce8ce1c0f49dfa::t_6a9bc62fd3ea72 32,41,71,82,86-88,108-109,117-118,120-126,157,171,237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d69afc2af8a7ab5852da447f83e177388acc4afa",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_07451707843a6c": 89,
+    "t_0d90fb9bcc295d": 14,
+    "t_10e5adb84d127e": 14,
+    "t_1150e095f96467": 89,
+    "t_1442bd5d1e6da5": 89,
+    "t_2026274b2ca74f": 14,
+    "t_24e7d5c6b2d8d3": 14,
+    "t_2752af83c08317": 89,
+    "t_4b67060c34c02f": 14,
+    "t_554b98160b411b": 89,
+    "t_5658804d71cab1": 14,
+    "t_56f454696001de": 89,
+    "t_58a7b8d3bfd965": 14,
+    "t_68f0e217e6a138": 89,
+    "t_6a9bc62fd3ea72": 14,
+    "t_6d4e1fc33dd36c": 89,
+    "t_7de0fc73164c05": 14,
+    "t_943dd2582aef44": 89,
+    "t_b1b68e26b241ab": 89,
+    "t_c9cb79de59137c": 89,
+    "t_db08d720f0de59": 89,
+    "t_e78f3a1e4086e8": 89
+  }
+}

@@ -1,0 +1,83 @@
+config/config_test.go
+  s_ce8ce1c0f49dfa::t_5274c59d8e9d1c 25-44
+pkg/imagemanager/nydus/registry_test.go
+  s_ce8ce1c0f49dfa::t_5274c59d8e9d1c 44,49-96
+  s_ce8ce1c0f49dfa::t_c4eb21b3337413 97
+internal/server/fsmanager_test.go
+  s_ce8ce1c0f49dfa::t_34e8f351408e85 150,164-165,173-175
+  s_ce8ce1c0f49dfa::t_962cd5c78a7ee5 20-21,25-30,36-37,137-149,151-163,166-171,176-177
+  s_ce8ce1c0f49dfa::t_7aba0719bd8581 172
+  s_ce8ce1c0f49dfa::t_f00d57c2e292ed 178
+pkg/imagemanager/conversion/queue_test.go
+  s_ce8ce1c0f49dfa::t_c7c1db1c86f310 1-7,9-13,15-18,22-28,30,35,41-43,53-54,57-58,92,94-96,109-110
+  s_ce8ce1c0f49dfa::t_1c5454076bd310 32-34,36-40,44-52,74-91,98
+  s_ce8ce1c0f49dfa::t_5d244e5f31ddd9 14,102-108
+  s_ce8ce1c0f49dfa::t_5274c59d8e9d1c 63-65,69-72
+  s_ce8ce1c0f49dfa::t_ef73951125759b 8,19-21,55-56,59-62,66-68,73,93,97,100
+  s_ce8ce1c0f49dfa::t_c501a67e916293 29,31,99,101
+internal/server/fsmanager.go
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 108-112
+pkg/imagemanager/module.go
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 32,41,104,143
+pkg/imagemanager/imageregistry/registry.go
+  s_ce8ce1c0f49dfa::t_3ce9692d54f12d 129-139,142-152
+  s_ce8ce1c0f49dfa::t_ef73951125759b 140-141
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_5d244e5f31ddd9 27-43
+pkg/imagemanager/conversion/queue.go
+  s_ce8ce1c0f49dfa::t_8b4bc3dfdeaba7 1-23,25-26,29-40,43-50,53-54,57-58,60-61,65-73,75-79,82-86,93-97,101-103,109-110,112-113,115-117,120-128,130-132,135-137,140-152,185-187,189-191,193-196,198-201,203,206-207,209-210,212-213,215,217,225,231-235,237,239
+  s_ce8ce1c0f49dfa::t_0ce3224e2d3100 24,41-42,51-52,55-56,59,62-64,74,98-100,104-108,111,114,118-119,129,133-134,138-139,153-159,161,179,184,188,204,227-229
+  s_ce8ce1c0f49dfa::t_4b1be880600e88 81,90-91,160,214
+  s_ce8ce1c0f49dfa::t_5d244e5f31ddd9 27-28,80,87-89,92,162-178,180-183,192,197,202,205,208,211,216,218-224,226,230,236,238
+config/config.go
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 23-24,113
+  s_ce8ce1c0f49dfa::t_5d244e5f31ddd9 114
+pkg/imagemanager/api/http.go
+  s_ce8ce1c0f49dfa::t_3d2c32a0b7cb5a 453
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 35,63,72-78,83,93,100,114,467,485,512-519,534-537,540,557-558
+configs/sandboxd.toml
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 161-167
+pkg/imagemanager/nydus/registry.go
+  s_ce8ce1c0f49dfa::t_3ce9692d54f12d 19,30,136-138,142-153,155-174
+  s_ce8ce1c0f49dfa::t_5d244e5f31ddd9 139-141,154
+  s_ce8ce1c0f49dfa::t_63633c624c4acb 175-176
+internal/server/server.go
+  s_ce8ce1c0f49dfa::t_c8d5543238cac1 983
+pkg/imagemanager/api/management_registry_integration_test.go
+  s_ce8ce1c0f49dfa::t_ddb60d5309171d 206
+  s_ce8ce1c0f49dfa::t_ef73951125759b 24,28,188-205,207,209-211,213-225,227-234
+  s_ce8ce1c0f49dfa::t_2525fd8dd2c989 208,212,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aad46061f582780cd8afc3e0832d6c101fd4d154",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ce3224e2d3100": 107,
+    "t_1c5454076bd310": 4,
+    "t_2525fd8dd2c989": 107,
+    "t_34e8f351408e85": 4,
+    "t_3ce9692d54f12d": 107,
+    "t_3d2c32a0b7cb5a": 107,
+    "t_4b1be880600e88": 107,
+    "t_5274c59d8e9d1c": 107,
+    "t_5d244e5f31ddd9": 107,
+    "t_8b4bc3dfdeaba7": 4,
+    "t_962cd5c78a7ee5": 4,
+    "t_c7c1db1c86f310": 4,
+    "t_c8d5543238cac1": 107,
+    "t_ddb60d5309171d": 107,
+    "t_ef73951125759b": 107
+  }
+}

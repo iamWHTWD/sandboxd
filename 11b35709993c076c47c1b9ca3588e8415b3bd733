@@ -1,0 +1,24 @@
+configs/sandboxd.toml
+  s_ce8ce1c0f49dfa::t_1968e1183a26d7 164-165
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_1968e1183a26d7 30-31,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "11b35709993c076c47c1b9ca3588e8415b3bd733",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1968e1183a26d7": 114
+  }
+}

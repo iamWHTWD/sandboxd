@@ -1,0 +1,33 @@
+pkg/resourcemanager/k8s_watch.go
+  s_8d737ed233a6d7::t_7b844dd0aa413d 248,259-264,268-270
+pkg/cgroupmanager/lease.go
+  s_8d737ed233a6d7::t_7b844dd0aa413d 22,157-158,167-172
+pkg/resourcemanager/k8s_watch_test.go
+  s_8d737ed233a6d7::t_6d895e18db7865 569-598
+pkg/resourcemanager/online_cgroup_test.go
+  s_8d737ed233a6d7::t_6e9207a9094678 366
+  s_8d737ed233a6d7::t_6d895e18db7865 337-365
+doc/node-memory-metrics.md
+  s_8d737ed233a6d7::t_6e9207a9094678 13,15,27
+pkg/cgroupmanager/ops_test.go
+  s_8d737ed233a6d7::t_6e9207a9094678 675-696
+pkg/resourcemanager/online_cgroup.go
+  s_8d737ed233a6d7::t_7b844dd0aa413d 43,45,309-310,312,318
+  s_8d737ed233a6d7::t_c84ec615a09694 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a20797251668e901b5b83141a1d10d8dc725cf6c",
+  "prompts": {},
+  "sessions": {
+    "s_8d737ed233a6d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e32f-a4e0-73f0-a1e2-0b57b29e895b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

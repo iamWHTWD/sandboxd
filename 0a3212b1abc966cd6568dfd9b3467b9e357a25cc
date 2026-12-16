@@ -1,0 +1,26 @@
+doc/node-memory-metrics.md
+  s_8d737ed233a6d7::t_200cfa9573ae55 17-19
+pkg/resourcemanager/module_test.go
+  s_8d737ed233a6d7::t_dd184e8b693be7 308-381,383-384,386,390-425
+  s_8d737ed233a6d7::t_200cfa9573ae55 442,451,462,474,483,490,509,516,526,533,551,559,565,579,588,604-605,611,616,620
+  s_8d737ed233a6d7::t_085e06c91fbb10 382,385,387-389
+pkg/resourcemanager/module.go
+  s_8d737ed233a6d7::t_4a37aa9f1b00be 41,106,108-109,223,234-235,252-255,307-311,316-317,364-365,450,452,486,501,506-571,573-575
+  s_8d737ed233a6d7::t_509213869bcdcc 107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a3212b1abc966cd6568dfd9b3467b9e357a25cc",
+  "prompts": {},
+  "sessions": {
+    "s_8d737ed233a6d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e32f-a4e0-73f0-a1e2-0b57b29e895b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  }
+}

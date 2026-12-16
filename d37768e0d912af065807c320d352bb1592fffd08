@@ -1,0 +1,102 @@
+pkg/imagemanager/conversion/reconcile.go
+  s_ce8ce1c0f49dfa::t_79ad661c56bcd6 123-124
+  s_ce8ce1c0f49dfa::t_5fdcb3b2b071a9 7,46,48,50-51,65
+internal/server/fsmanager_conversion_test.go
+  s_ce8ce1c0f49dfa::t_8d7f4ab2136cbb 59,61,63,108-131
+  s_ce8ce1c0f49dfa::t_70e9734b50cd1c 132
+pkg/imagemanager/conversion/queue_test.go
+  s_ce8ce1c0f49dfa::t_79ad661c56bcd6 46-47
+  s_ce8ce1c0f49dfa::t_9183bb2185b0af 8,21,24,32-34,40,42,49,52-54,56-61,64-65,68-70,73,75-76,78-86,89-97,99-100,103-105,107-108,110-123
+pkg/imagemanager/api/rootfs_test.go
+  s_ce8ce1c0f49dfa::t_575ed8505f380a 19-20,26,32,35-37,39,41,43-44,46,50,52,55,57,59-60,62,64-67,69-71,73-76,78-80
+  s_ce8ce1c0f49dfa::t_dbecc918f7b15a 48,53,61,63,68,72,77
+config/config_test.go
+  s_ce8ce1c0f49dfa::t_efef74df4ec406 60,63
+pkg/imagemanager/module.go
+  s_ce8ce1c0f49dfa::t_ac019bc5d1b24d 123,126,130,148,156-158,170,172
+pkg/imagemanager/conversion/queue.go
+  s_ce8ce1c0f49dfa::t_5fdcb3b2b071a9 206,494-496,499,505,507-510,512-516,518-519,522-523,525,527
+  s_ce8ce1c0f49dfa::t_79ad661c56bcd6 10,311,414,464,517
+pkg/imagemanager/nydus/stage_test.go
+  s_ce8ce1c0f49dfa::t_9a08c56f382731 14-16,21,23,29-36,41-42,44-45,47,50,53,57-67
+  s_ce8ce1c0f49dfa::t_59dfdaca9c622a 46,54-55
+pkg/imagemanager/nydus/stage.go
+  s_ce8ce1c0f49dfa::t_9f21574b5814e6 103-109,112-115,232
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_c509b812467fba 70-72
+pkg/imagemanager/nydus/registry.go
+  s_ce8ce1c0f49dfa::t_9f21574b5814e6 113,123,149-150,160-161,167-168,170-172
+  s_ce8ce1c0f49dfa::t_7f180634a02bbc 111-112,114-117,162,169
+  s_ce8ce1c0f49dfa::t_f283e6dbf753ad 173
+pkg/imagemanager/api/recovery.go
+  s_ce8ce1c0f49dfa::t_6013e047a7c329 156-161
+pkg/imagemanager/api/management.go
+  s_ce8ce1c0f49dfa::t_dbecc918f7b15a 15,40,91,163
+internal/server/fsmanager.go
+  s_ce8ce1c0f49dfa::t_3dbbf20354d4c5 521-523,527-535,545,547,569,572,575-576,615,660
+  s_ce8ce1c0f49dfa::t_ac019bc5d1b24d 115-118,148,160
+  s_ce8ce1c0f49dfa::t_7bf36c4a515d0d 608,641,652
+  s_ce8ce1c0f49dfa::t_9009d8b6aaddbc 47,88,125-127,131,134,137-138,140,143-147,149-152,164,169,171-172,174-175,595,604-606,609,613,630,632-635,638-640,642-645
+  s_ce8ce1c0f49dfa::t_960703de502083 38-40
+  s_ce8ce1c0f49dfa::t_c781089ba91717 165-167,170,558-560,566-568,570-571,573-574,577,603,607
+pkg/imagemanager/distillfs/daemon.go
+  s_ce8ce1c0f49dfa::t_9f21574b5814e6 530,601,617-618,647-648,654
+  s_ce8ce1c0f49dfa::t_5dc9d74405344f 651-652
+pkg/imagemanager/api/shared_oci.go
+  s_ce8ce1c0f49dfa::t_6013e047a7c329 62,121,138-143,153-155,157,164
+pkg/imagemanager/distillfs/mount_failed_test.go
+  s_ce8ce1c0f49dfa::t_9a08c56f382731 233
+  s_ce8ce1c0f49dfa::t_733234a890210a 19,24-25,510-530
+  s_ce8ce1c0f49dfa::t_5f3e6fcf185689 531
+internal/server/imagemount.go
+  s_ce8ce1c0f49dfa::t_9009d8b6aaddbc 320,329,335,364,366
+  s_ce8ce1c0f49dfa::t_c781089ba91717 317-319,324-326,332,338-347,350-351,354,360-361,363,365,369-373,382,384,390,395,404-405
+pkg/imagemanager/nydus/bootstrap.go
+  s_ce8ce1c0f49dfa::t_9f21574b5814e6 55-56,58-60
+pkg/imagemanager/api/http.go
+  s_ce8ce1c0f49dfa::t_0d3b411a1239a1 349,448-449
+  s_ce8ce1c0f49dfa::t_6013e047a7c329 433-435,437,439,495
+  s_ce8ce1c0f49dfa::t_c509b812467fba 303,307-317,319-323,325,327-329,331,333,335-336,342,345,347-348,405-413,450,507,536
+pkg/imagemanager/api/rootfs.go
+  s_ce8ce1c0f49dfa::t_3dbbf20354d4c5 121-125,199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d37768e0d912af065807c320d352bb1592fffd08",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d3b411a1239a1": 103,
+    "t_3dbbf20354d4c5": 103,
+    "t_575ed8505f380a": 102,
+    "t_59dfdaca9c622a": 1,
+    "t_5dc9d74405344f": 1,
+    "t_5fdcb3b2b071a9": 4,
+    "t_6013e047a7c329": 102,
+    "t_733234a890210a": 1,
+    "t_79ad661c56bcd6": 4,
+    "t_7bf36c4a515d0d": 4,
+    "t_7f180634a02bbc": 1,
+    "t_8d7f4ab2136cbb": 4,
+    "t_9009d8b6aaddbc": 4,
+    "t_9183bb2185b0af": 1,
+    "t_960703de502083": 103,
+    "t_9a08c56f382731": 1,
+    "t_9f21574b5814e6": 1,
+    "t_ac019bc5d1b24d": 103,
+    "t_c509b812467fba": 103,
+    "t_c781089ba91717": 4,
+    "t_dbecc918f7b15a": 103,
+    "t_efef74df4ec406": 102
+  }
+}

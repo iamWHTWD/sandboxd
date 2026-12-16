@@ -1,0 +1,58 @@
+pkg/imagemanager/api/shared_oci_test.go
+  s_ce8ce1c0f49dfa::t_d8ac61972022d5 37,58-86
+  s_ce8ce1c0f49dfa::t_ac31fe541e537c 87
+pkg/imagemanager/conversion/queue_test.go
+  s_ce8ce1c0f49dfa::t_7b2f4e6b5200f0 17,65-66,100,152-153,178-221,225-233,237-251
+  s_ce8ce1c0f49dfa::t_e01d5dfff66880 64,176-177,222-224,234-236,252
+pkg/imagemanager/api/http.go
+  s_ce8ce1c0f49dfa::t_316386f168a2d8 33,35,105,459-471,655,658-664,666
+pkg/imagemanager/conversion/queue.go
+  s_ce8ce1c0f49dfa::t_a9b6fdf194fb01 47,50-52,55-57,60-63,70,77,92,105,133,170-171,205-206,254-255,281-282
+  s_ce8ce1c0f49dfa::t_4352263166b6b7 11,19,22,48-49,53-54,58-59,134,138,154,156,158-160,163-164,172-204,216,220,223,226,230,235,239,242,245,250,253,256-280,283-287,292,295-305,307
+pkg/imagemanager/module.go
+  s_ce8ce1c0f49dfa::t_316386f168a2d8 168
+pkg/imagemanager/api/shared_oci.go
+  s_ce8ce1c0f49dfa::t_d8ac61972022d5 48-49,80-92,102-104,115
+pkg/imagemanager/api/rootfs.go
+  s_ce8ce1c0f49dfa::t_316386f168a2d8 57-82,86,88,92-94
+  s_ce8ce1c0f49dfa::t_f9b1a46381c7fd 49,83-85,87,120
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_345758c577210b 39,41
+internal/langrtmanager/rootfs.go
+  s_ce8ce1c0f49dfa::t_d8ac61972022d5 207
+pkg/imagemanager/api/rootfs_test.go
+  s_ce8ce1c0f49dfa::t_35f143def35960 33-35,39-40,59-60,73-82,167-204,206
+  s_ce8ce1c0f49dfa::t_72f88f00057a85 227-228,236,253-255,269
+  s_ce8ce1c0f49dfa::t_1681642eff5e22 17,30-32,36-38,41-42,72
+  s_ce8ce1c0f49dfa::t_316386f168a2d8 9,23,149-166,205,207,229-235,237-252,256-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e69042aaa652ed913ab120850155484fb6afba7",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1681642eff5e22": 90,
+    "t_316386f168a2d8": 90,
+    "t_345758c577210b": 90,
+    "t_35f143def35960": 90,
+    "t_4352263166b6b7": 15,
+    "t_72f88f00057a85": 90,
+    "t_7b2f4e6b5200f0": 15,
+    "t_a9b6fdf194fb01": 15,
+    "t_d8ac61972022d5": 15,
+    "t_e01d5dfff66880": 15,
+    "t_ee77c44ba7c0fc": 15,
+    "t_f9b1a46381c7fd": 90
+  }
+}

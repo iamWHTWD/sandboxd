@@ -1,0 +1,36 @@
+pkg/imagemanager/conversion/queue_test.go
+  s_ce8ce1c0f49dfa::t_8b6ef7979183f3 26-27,29-33,35,42,47,53,58,84-87,95,100-101,105-109,112-126
+  s_ce8ce1c0f49dfa::t_ac28734be30e82 60,69-74
+  s_ce8ce1c0f49dfa::t_fef1940dfc6d6e 127
+pkg/imagemanager/conversion/queue.go
+  s_ce8ce1c0f49dfa::t_fa21e62b77c0ab 10,45,52,70,79,107,118,122-123,127-128,142-143,145,147,155,161-162
+doc/oci-cache.md
+  s_ce8ce1c0f49dfa::t_9995d79494c981 43,45
+pkg/imagemanager/api/management_registry_integration_test.go
+  s_ce8ce1c0f49dfa::t_9995d79494c981 192-196
+pkg/imagemanager/api/http.go
+  s_ce8ce1c0f49dfa::t_fa21e62b77c0ab 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d0e0c0ea6e2d6ae4d11bedca74be18bdfa5a701d",
+  "prompts": {},
+  "sessions": {
+    "s_ce8ce1c0f49dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a2-ff25-79b1-b98e-04098d3ad2a0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_032ae42efed767": 125,
+    "t_8b6ef7979183f3": 125,
+    "t_9995d79494c981": 125,
+    "t_ac28734be30e82": 125,
+    "t_fa21e62b77c0ab": 125
+  }
+}

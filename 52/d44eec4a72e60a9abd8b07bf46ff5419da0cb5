@@ -1,0 +1,25 @@
+test/e2e/e2e-run.sh
+  s_6aa8c93d65fc0e::t_f9ed3fcff2edbd 972-975,1000
+test/e2e/e2e_run_test.go
+  s_6aa8c93d65fc0e::t_daffefa6d4e999 117,119-122,124-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "52d44eec4a72e60a9abd8b07bf46ff5419da0cb5",
+  "prompts": {},
+  "sessions": {
+    "s_6aa8c93d65fc0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cc7-9167-7900-a845-357e8c03770d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghongtao.wangho <wanghongtao.wangho@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_daffefa6d4e999": 14,
+    "t_f9ed3fcff2edbd": 14
+  }
+}
